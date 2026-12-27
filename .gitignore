@@ -4,3 +4,4 @@
 *.fig
 slprj/
 *.slxc
+data/cab_field.csv
