@@ -1,7 +1,7 @@
 % Plot one 30-second window of measured vehicle speed and cab acceleration.
 window = 1;  % Choose 1 through 11
-folder = fileparts(mfilename('fullpath'));
-data = load(fullfile(folder, 'data', 'cab_field.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+data = load(fullfile(repoRoot, 'data', 'cab_field.mat'));
 time_s = (0:size(data.cab_z_g, 1)-1)' / data.fs_Hz;
 
 figure('Color', 'w');

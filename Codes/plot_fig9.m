@@ -1,8 +1,8 @@
 % Fig. 9. Belt-drive measurements and load-power comparisons.
 % Only the displayed data are included. The line and R-squared come from
 % the original full fit, before decimation for the force-velocity panel.
-folder = fileparts(mfilename('fullpath'));
-d = load(fullfile(folder,'data','fig9.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+d = load(fullfile(repoRoot,'data','fig9.mat'));
 figure('Color','w','Position',[100 100 1200 360])
 tiledlayout(1,3,'TileSpacing','compact','Padding','compact')
 nexttile

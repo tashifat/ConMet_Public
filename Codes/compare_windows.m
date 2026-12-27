@@ -1,7 +1,7 @@
 % Compare three field windows on the same time and amplitude scales.
 windows = [1 4 6];  % Choose any three columns from 1 through 11.
-folder = fileparts(mfilename('fullpath'));
-d = load(fullfile(folder,'data','cab_field.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+d = load(fullfile(repoRoot,'data','cab_field.mat'));
 t = (0:size(d.cab_z_g,1)-1)'/d.fs_Hz;
 speed = d.speed_mph(:,windows);
 accel = 9.81*d.cab_z_g(:,windows);

@@ -1,6 +1,6 @@
 % Estimate the vertical cab acceleration spectrum with Welch averaging.
-folder = fileparts(mfilename('fullpath'));
-data = load(fullfile(folder, 'data', 'cab_field.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+data = load(fullfile(repoRoot, 'data', 'cab_field.mat'));
 [frequency_Hz, cabPSD] = cab_spectrum(data);
 
 figure('Color', 'w');

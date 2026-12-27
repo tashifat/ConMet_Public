@@ -1,7 +1,7 @@
 % Fig. 3. Generate the roads and compare measured and modeled cab spectra.
-folder = fileparts(mfilename('fullpath'));
-data = load(fullfile(folder,'data','cab_field.mat'));
-model = load(fullfile(folder,'data','fig3.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+data = load(fullfile(repoRoot,'data','cab_field.mat'));
+model = load(fullfile(repoRoot,'data','fig3.mat'));
 [t,z] = generate_road_profiles();
 [f,P] = cab_spectrum(data);
 band = f >= 0.5 & f <= 20;

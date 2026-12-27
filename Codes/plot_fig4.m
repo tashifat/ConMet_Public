@@ -1,8 +1,8 @@
 % Fig. 4. Signed trailer motion relative to axle 4 with the stock damper.
 % The dashed means and spectra use the full 34.41 s record, while the
 % visible time history contains only the 15-20 s interval.
-folder = fileparts(mfilename('fullpath'));
-d = load(fullfile(folder,'data','fig4.mat'));
+repoRoot = fileparts(fileparts(mfilename('fullpath')));
+d = load(fullfile(repoRoot,'data','fig4.mat'));
 names = {'Displacement (mm)','Velocity (m/s)','Damper force (kN)'};
 symbols = {'\Delta','\dot{\Delta}','F_{\mathrm{d}}'};
 units = {'mm^2/Hz','(m/s)^2/Hz','kN^2/Hz'};
